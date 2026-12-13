@@ -377,3 +377,7 @@ En `marca/`, generados con `marca/generar_portadas.py` (Pillow + Oswald 700), si
 - `banner_youtube_2560x1440.jpg`: banner del canal. `banner_zona_segura_movil.png` muestra lo que se ve en el móvil y `banner_guia_zona_segura.png` marca la zona segura en rojo (solo es una guía: no se sube).
 
 Son ilustraciones vectoriales hechas por código, no arte generado: la sierra, la cresta en onda verde y la ventana ámbar. Si más adelante quieres una sierra más fotográfica, usa el prompt de la sección 3.1 como fondo y conserva encima la onda, la ventana y el texto.
+
+## Avatar circular
+
+`marca/avatar_800.png` (para subir) y `marca/avatar_2000.jpg` (alta resolución). Sin texto: la cresta en onda verde y la ventana ámbar, centradas para que el recorte circular no corte nada. `marca/prueba_avatar_circular.png` lo muestra en círculo a 98, 48, 36 y 24 px, sobre fondo claro y oscuro. Sirve para YouTube, Facebook y como foto de perfil en cualquier otra red.

@@ -163,3 +163,24 @@ guia = banner.copy()
 ImageDraw.Draw(guia).rectangle((507, 508, 2053, 931), outline=(255, 80, 80), width=6)
 guia.resize((1280, 720), Image.LANCZOS).save(OUT + '/banner_guia_zona_segura.png')
 print('ok')
+
+# ---------- Avatar (YouTube, Facebook, otros) 2000x2000, se exporta también a 800 ----------
+A = 2000
+av = scene(A, A, horizon=1180, burst_x=(560, 1440), burst_h=560, line_w=64, window=(1230, 1400), s=0.75)
+av = av.convert('RGB')
+av.save(OUT + '/avatar_2000.jpg', quality=94)
+av.resize((800, 800), Image.LANCZOS).save(OUT + '/avatar_800.png')
+# vista previa en círculo a los tamaños reales del feed, sobre fondo claro y oscuro
+prev = Image.new('RGB', (560, 260), (255, 255, 255))
+ImageDraw.Draw(prev).rectangle((0, 130, 560, 260), fill=(15, 15, 15))
+x = 20
+for size in (98, 48, 36, 24):
+    small = av.resize((size, size), Image.LANCZOS)
+    m = Image.new('L', (size * 4, size * 4), 0)
+    ImageDraw.Draw(m).ellipse((0, 0, size * 4 - 1, size * 4 - 1), fill=255)
+    m = m.resize((size, size), Image.LANCZOS)
+    for y0 in (16, 146):
+        prev.paste(small, (x, y0 + (98 - size) // 2), m)
+    x += size + 40
+prev.save(OUT + '/prueba_avatar_circular.png')
+print('avatar ok')
