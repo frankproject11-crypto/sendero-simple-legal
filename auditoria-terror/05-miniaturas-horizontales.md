@@ -347,7 +347,7 @@ Negative: [NEGATIVE BASE] + `moon, stars, multiple lights, city lights, people`
 
 **Concepto:** la misma sierra con niebla de la portada de Spotify, en panorámica, con la **cresta convertida en onda verde** de punta a punta. La ráfaga de picos queda dentro de la zona segura y una ventana ámbar en la ladera, también dentro. Fuera de la zona segura solo hay cielo y niebla, así que no se pierde nada al recortar.
 
-- **Dentro de la zona segura, a la izquierda (x 560–1400):** `LOS ECOS DE LA FRECUENCIA` en Oswald 700, ~110 px de cuerpo, `#F2EEE6`; debajo, a ~48 px y en `#A9BEC2`: `Relatos de terror y leyendas de Hidalgo y Puebla`.
+- **Dentro de la zona segura, a la izquierda (x 560–1400):** `LOS ECOS DE LA FRECUENCIA` en Oswald 700, ~110 px de cuerpo, `#F2EEE6`; debajo, a ~44 px y en `#A9BEC2`: `Relatos de terror y leyendas` (sin región: el canal cubre México y el mundo).
 - **Dentro de la zona segura, a la derecha (x 1500–2000):** la ráfaga de picos de la onda y la ventana ámbar (x ≈ 1850, y ≈ 840).
 - **Frecuencia de publicación:** una línea pequeña bajo el lema solo si hay un calendario que se cumpla (`Nuevo relato cada [día]` **[AJUSTAR al calendario real]**). Si no se cumple, no se pone.
 - **Esquina inferior derecha del banner:** YouTube coloca ahí los enlaces en algunas vistas; déjala vacía.

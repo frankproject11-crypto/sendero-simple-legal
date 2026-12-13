@@ -154,7 +154,7 @@ BW, BH = 2560, 1440
 banner = scene(BW, BH, horizon=885, burst_x=(1480, 2000), burst_h=210, line_w=14, window=(1860, 918), s=0.42)
 text(banner, (560, 535), 'LOS ECOS', 110, TEXTO, 'lt')
 text(banner, (560, 655), 'DE LA FRECUENCIA', 110, TEXTO, 'lt')
-text(banner, (564, 795), 'Relatos de terror y leyendas de Hidalgo y Puebla', 44, NIEBLA_LUZ, 'lt')
+text(banner, (564, 795), 'Relatos de terror y leyendas', 44, NIEBLA_LUZ, 'lt')
 banner = banner.convert('RGB')
 banner.save(OUT + '/banner_youtube_2560x1440.jpg', quality=93)
 # vista de la zona segura (lo que se ve en móvil) con guía
