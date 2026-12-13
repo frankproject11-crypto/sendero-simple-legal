@@ -368,3 +368,12 @@ En `miniaturas/` hay un boceto 1280×720 de cada video, maquetado con este siste
 - `antes_despues_movil.png`: miniatura actual frente a la propuesta, a 168 px de ancho (tamaño real en el feed del móvil).
 - `generar_bocetos.py`: el script con el que se maquetaron (Pillow).
 - Mineral del Chico usa provisionalmente el arte del interior oscuro; el concepto pide una silueta en el sendero.
+
+## Portada de Spotify y banner (listos para subir)
+
+En `marca/`, generados con `marca/generar_portadas.py` (Pillow + Oswald 700), siguiendo las secciones 3.1 y 4:
+
+- `portada_spotify_3000.jpg`: portada del podcast, 3000×3000. Pruebas de tamaño: `prueba_portada_60.png` y `prueba_portada_300.png`.
+- `banner_youtube_2560x1440.jpg`: banner del canal. `banner_zona_segura_movil.png` muestra lo que se ve en el móvil y `banner_guia_zona_segura.png` marca la zona segura en rojo (solo es una guía: no se sube).
+
+Son ilustraciones vectoriales hechas por código, no arte generado: la sierra, la cresta en onda verde y la ventana ámbar. Si más adelante quieres una sierra más fotográfica, usa el prompt de la sección 3.1 como fondo y conserva encima la onda, la ventana y el texto.
